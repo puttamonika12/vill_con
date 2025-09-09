@@ -1,0 +1,66 @@
+import type { Complaint } from './types';
+
+export const mockComplaints: Complaint[] = [
+  {
+    id: 'C001',
+    category: 'Water Leakage',
+    description: 'There is a major water pipe leakage near the main market square. It has been leaking for 3 days now and a lot of water is being wasted. It is also causing traffic issues.',
+    photoUrl: 'https://picsum.photos/600/400',
+    location: { lat: 12.9716, lng: 77.5946 },
+    status: 'Solved',
+    submittedBy: 'Ramesh Kumar',
+    submittedByEmail: 'ramesh@example.com',
+    createdAt: new Date('2024-07-15T09:00:00Z'),
+    resolvedAt: new Date('2024-07-16T14:30:00Z'),
+    feedback: {
+      rating: 5,
+      review: 'Excellent and swift response from the team. The issue was fixed in a day. Very happy with the service!',
+    },
+    aiSummary: 'The user reported a significant water pipe leak in a busy market area, which was wasting water and disrupting traffic. The issue was resolved within a day, and the user provided highly positive feedback, praising the quick and effective response.',
+  },
+  {
+    id: 'C002',
+    category: 'Waste Dumping',
+    description: 'Someone is dumping garbage behind the community hall. It is creating a foul smell and is a health hazard for children playing nearby.',
+    photoUrl: 'https://picsum.photos/600/401',
+    location: { lat: 12.9720, lng: 77.5950 },
+    status: 'In Progress',
+    submittedBy: 'Priya Sharma',
+    submittedByEmail: 'priya@example.com',
+    createdAt: new Date('2024-07-17T11:20:00Z'),
+  },
+  {
+    id: 'C003',
+    category: 'Electricity Shortage',
+    description: 'Frequent power cuts in Sector B. We are experiencing outages almost every day for several hours. This is affecting work from home and daily chores.',
+    status: 'Pending',
+    submittedBy: 'Amit Singh',
+    submittedByEmail: 'amit@example.com',
+    createdAt: new Date('2024-07-18T08:00:00Z'),
+  },
+  {
+    id: 'C004',
+    category: 'Poor Sanitation',
+    description: 'The public toilets near the bus stand are not being cleaned regularly. They are in a very unhygienic condition.',
+    photoUrl: 'https://picsum.photos/600/402',
+    location: { lat: 12.9700, lng: 77.5920 },
+    status: 'Pending',
+    submittedBy: 'Sunita Devi',
+    submittedByEmail: 'sunita@example.com',
+    createdAt: new Date('2024-07-18T10:15:00Z'),
+  },
+  {
+    id: 'C005',
+    category: 'Water Scarcity',
+    description: 'No water supply in our area for the last 2 days. We are having to buy water tankers which is very expensive.',
+    status: 'Solved',
+    submittedBy: 'Vijay Raj',
+    submittedByEmail: 'vijay@example.com',
+    createdAt: new Date('2024-07-14T18:00:00Z'),
+    resolvedAt: new Date('2024-07-15T19:00:00Z'),
+    feedback: {
+        rating: 4,
+        review: 'The issue was resolved, but it took a bit longer than expected. Communication could be better.',
+    }
+  },
+];
